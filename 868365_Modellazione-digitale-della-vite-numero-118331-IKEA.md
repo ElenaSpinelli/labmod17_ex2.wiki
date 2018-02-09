@@ -11,4 +11,17 @@ Selezionare gli spigoli mostrati in foto e cliccare sul comando Bridge
 Selezionare ora gli spigoli interni e fare nuovamente bridge
 
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/4.PNG)
-Selezionare ora gli spigoli più in basso dell oggetto come in foto ed estruderli erso il basso
+Selezionare ora gli spigoli più in basso dell' oggetto come in foto, estruderli verso il basso e successivamente allinearli suull'asse z
+
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/5.PNG)
+Selezionare la faccia come in foto ed eliminarla...
+
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/6.PNG)
+... dopodichè con edges>>insert_vertex creare tre vertici come in  foto
+
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/7.PNG)
+Estrudere i due edges modtrati nell foto  e dopo..
+
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/8.PNG)
+...e collegarli ai tre vertici prima creati tramite il comando "target weld". A questo punto selezionare gli edges intorno e applicare il coomando bridge per ottenere il risultato della foto
+
