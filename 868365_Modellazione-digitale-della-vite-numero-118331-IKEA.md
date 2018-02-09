@@ -26,8 +26,10 @@ Estrudere i due edges modtrati nell foto  e dopo..
 ...e collegarli ai tre vertici prima creati tramite il comando "target weld". A questo punto selezionare gli edges intorno e applicare il coomando bridge per ottenere il risultato della foto. 
 
 Ripetere il procedimento per la parte superiore della vite.
-A questo punto, selezionare il border superiore della vite ed estruderlo tenendo Shift premuto, mentre si usa il comando "scala lungo i pianixy" (scalare per ingrandire) e successivamente estrudere , tenendo Shift premuto, muovendo il bordo lungo l'asse z (in verso positivo all'asse)
+A questo punto, selezionare il border superiore della vite ed estruderlo tenendo Shift premuto, mentre si usa il comando "scala lungo i pianixy" (scalare per ingrandire) e successivamente estrudere (per tre volte come nella seguente foto), tenendo Shift premuto, muovendo il bordo lungo l'asse z (in verso positivo all'asse)
 
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/9.PNG)
 Così facendo odvreste ottenere il risultato in foto.
+
+A questo ppunto estrudete nuovamente il bordo scalandolo per farlo tornare allo spessore originale.
 
