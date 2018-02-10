@@ -29,7 +29,31 @@ Ripetere il procedimento per la parte superiore della vite.
 A questo punto, selezionare il border superiore della vite ed estruderlo tenendo Shift premuto, mentre si usa il comando "scala lungo i pianixy" (scalare per ingrandire) e successivamente estrudere (per tre volte come nella seguente foto), tenendo Shift premuto, muovendo il bordo lungo l'asse z (in verso positivo all'asse)
 
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/9.PNG)
-Così facendo odvreste ottenere il risultato in foto.
+Così facendo dovreste ottenere il risultato in foto.
 
-A questo ppunto estrudete nuovamente il bordo scalandolo per farlo tornare allo spessore originale.
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/12.PNG)
+A questo punto estrudere nuovamente il bordo scalandolo per farlo tornare allo spessore originale, estruderlo verso l'alto, allargare nuovamente con Shift+scala, estruderlo di nuovo verso l'alto e restringerlo (nuovamente) di poco con Shift+scala. (Basatevi su voto sopra) 
 
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/10.PNG)
+Selezionate ora 4 dei rettangoli che costituiscono la parte centrale della vite (non adiacenti) come in foto ee eliminateli
+
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/11.PNG)
+selezionate i bordi che si sono così creati e, mettendo il sistema di riferimento su "local" estrudete i bordi verso l'interno della vite e doi cliccate su "cap"
+
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/13.PNG)
+Curate ora la testa della vite e collegate due spigoli opposti
+
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/14.PNG)
+selezionate poi i bordi che si sono formati e cliccate sul comando "cap". Inserite poi quattro vertici  sui due spigoli al centro in modo da formare i vertici di un ipotetico quadrato centrale
+
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/15.PNG)
+collegate poi i vertici centrali al bordo ottagonale come in foto e successivamente ..
+
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/16.PNG)
+..eliminare i cinque quadrati centrali
+
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/17.PNG)
+Estrudete poi il bordo così creato verso il basso (sistema di riferimento su view) e collegate con bridge gli spigoli in modo da riformare i cinque quadrati.
+
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex2/master/img/tutorial/vite_no_118331/18.PNG)
+La vostra vite è così finita!
